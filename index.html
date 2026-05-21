@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LP制作ポートフォリオ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: #f7f7f5;
+      color: #2d2d2d;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #1a1a1a;
+      color: #fff;
+      padding: 40px 24px;
+      text-align: center;
+    }
+    header h1 { font-size: clamp(1.4rem, 3vw, 2rem); margin-bottom: 8px; }
+    header p  { font-size: .9rem; color: rgba(255,255,255,.6); }
+    main {
+      flex: 1;
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,.08);
+      transition: transform .2s, box-shadow .2s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 32px rgba(0,0,0,.12);
+    }
+    .card__thumb {
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+    .card__thumb--kaikei { background: linear-gradient(135deg, #1A3557 0%, #2a5080 100%); }
+    .card__thumb--komuten { background: linear-gradient(135deg, #6B4A3A 0%, #9a6b52 100%); }
+    .card__body { padding: 24px; }
+    .card__label {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 3px;
+      margin-bottom: 10px;
+    }
+    .card__label--kaikei  { background: #1A3557; color: #C49A27; }
+    .card__label--komuten { background: #4A7C59; color: #fff; }
+    .card__title { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+    .card__desc  { font-size: .83rem; color: #666; line-height: 1.7; }
+    footer {
+      text-align: center;
+      font-size: .78rem;
+      color: #aaa;
+      padding: 32px 24px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LP制作ポートフォリオ</h1>
+    <p>HTML / CSS / JS のみで制作したサンプルランディングページ集</p>
+  </header>
+  <main>
+    <div class="grid">
+      <a href="kaikei/" class="card">
+        <div class="card__thumb card__thumb--kaikei">⚖️</div>
+        <div class="card__body">
+          <span class="card__label card__label--kaikei">会計・税務</span>
+          <h2 class="card__title">じゃすみん会計事務所</h2>
+          <p class="card__desc">個人事業主・フリーランス向けの記帳代行・確定申告サポート。ネイビー×ゴールドで信頼感を演出したフォーマルデザイン。</p>
+        </div>
+      </a>
+      <a href="komuten/" class="card">
+        <div class="card__thumb card__thumb--komuten">🏠</div>
+        <div class="card__body">
+          <span class="card__label card__label--komuten">建築・工務店</span>
+          <h2 class="card__title">ふたば建築工房</h2>
+          <p class="card__desc">地元密着の工務店向けLP。ブラウン×グリーンで温かみと自然素材感を表現。施工事例ギャラリー・家づくりの流れを搭載。</p>
+        </div>
+      </a>
+    </div>
+  </main>
+  <footer>
+    ※このサイトはポートフォリオ用のサンプル集です。掲載された事業者・事務所は実在しません。
+  </footer>
+</body>
+</html>

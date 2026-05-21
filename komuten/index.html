@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ふたば建築工房 | 長野・松本の地元工務店</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-mark"><i class="fas fa-home"></i></span>
+        <span class="header__logo-text">
+          <span class="header__logo-main">ふたば建築工房</span>
+          <span class="header__logo-sub">Futaba Kenchiku Kobo</span>
+        </span>
+      </a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="#concept">想い</a></li>
+          <li><a href="#gallery">施工事例</a></li>
+          <li><a href="#process">家づくりの流れ</a></li>
+          <li><a href="#pricing">料金</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn--accent header__cta">無料相談はこちら</a>
+      <button class="header__hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- モバイルメニュー -->
+  <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <ul>
+      <li><a href="#concept"   class="mobile-nav__link">私たちの想い</a></li>
+      <li><a href="#gallery"   class="mobile-nav__link">施工事例</a></li>
+      <li><a href="#process"   class="mobile-nav__link">家づくりの流れ</a></li>
+      <li><a href="#pricing"   class="mobile-nav__link">料金の目安</a></li>
+      <li><a href="#faq"       class="mobile-nav__link">よくある質問</a></li>
+      <li><a href="#contact"   class="mobile-nav__link">お問い合わせ</a></li>
+      <li><a href="#contact"   class="mobile-nav__link mobile-nav__link--cta">無料相談はこちら</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== ファーストビュー ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="images/hero.jpg" alt="" class="hero__bg-img">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__inner">
+      <p class="hero__label">長野・松本の地元工務店</p>
+      <h1 class="hero__title">家族の笑顔が、<br>一番の完成図。</h1>
+      <p class="hero__desc">地元の木を使い、職人が一棟一棟丁寧に。<br>あなたの「こうしたい」を、かたちにします。</p>
+      <div class="hero__btns">
+        <a href="#gallery" class="btn btn--accent btn--lg">施工事例を見る</a>
+        <a href="#contact" class="btn btn--outline btn--lg">無料相談はこちら</a>
+      </div>
+    </div>
+    <a href="#concept" class="hero__scroll" aria-label="下へスクロール">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ========== コンセプト ========== -->
+  <section class="concept section" id="concept">
+    <div class="container concept__inner">
+      <div class="concept__img-wrap">
+        <div class="concept__img-placeholder">
+          <i class="fas fa-hard-hat"></i>
+          <span>代表・宮野 健太</span>
+        </div>
+      </div>
+      <div class="concept__body">
+        <p class="concept__eyebrow">私たちの想い</p>
+        <h2 class="concept__title">地元の木で、<br>地元の家を。</h2>
+        <p class="concept__text">
+          ふたば建築工房は、長野・松本で30年続く職人工務店です。<br>
+          代表の宮野が毎日現場に立ち、一棟一棟に責任を持ってお応えします。
+        </p>
+        <p class="concept__text">
+          材料は地元長野産の無垢材を中心に使用。<br>
+          化学物質の少ない自然素材を選び、家族が安心して暮らせる家をつくります。
+        </p>
+        <p class="concept__text">
+          「お客様は一生に一度の買い物をしている」—その重みを忘れず、<br>
+          完工後も地元の工務店として10年間のアフターフォローをお約束します。
+        </p>
+        <div class="concept__sign">
+          <span>ふたば建築工房 代表</span>
+          <strong>宮野 健太</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 選ばれる理由 ========== -->
+  <section class="reasons section section--bg" id="reasons">
+    <div class="container">
+      <h2 class="section__title">ふたばが選ばれる<span class="accent">3つ</span>の理由</h2>
+      <div class="reasons__grid">
+        <div class="reasons__card">
+          <div class="reasons__icon"><i class="fas fa-tree"></i></div>
+          <h3 class="reasons__title">地元産の無垢材を使用</h3>
+          <p class="reasons__desc">長野県産のヒノキ・スギを中心に使用。地元の木は地元の気候に強く、年月とともに味わいが増します。化学物質を抑えた自然素材の家で、家族が健康に暮らせます。</p>
+        </div>
+        <div class="reasons__card">
+          <div class="reasons__icon"><i class="fas fa-hammer"></i></div>
+          <h3 class="reasons__title">代表が毎日現場に立つ</h3>
+          <p class="reasons__desc">「顔の見える工務店」をモットーに、代表・宮野が全棟の現場管理を担当。下請けに丸投げせず、職人として責任を持って仕上げます。</p>
+        </div>
+        <div class="reasons__card">
+          <div class="reasons__icon"><i class="fas fa-shield-alt"></i></div>
+          <h3 class="reasons__title">完工後10年アフターフォロー</h3>
+          <p class="reasons__desc">地元工務店だからこそ、建てた後も近くにいます。定期点検・不具合対応を10年間無償で対応。ずっと安心して住み続けられます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 施工事例ギャラリー ========== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <h2 class="section__title">施工事例</h2>
+      <p class="section__desc">地元・長野で建てた、ふたばの家たち。</p>
+      <div class="gallery__grid">
+        <div class="gallery__item">
+          <div class="gallery__thumb gallery__thumb--1">
+            <div class="gallery__overlay">
+              <span class="gallery__tag">平屋・30坪</span>
+              <p class="gallery__caption">木のぬくもりが家族を包む平屋の家</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__thumb gallery__thumb--2">
+            <div class="gallery__overlay">
+              <span class="gallery__tag">2階建て・35坪</span>
+              <p class="gallery__caption">子育て家族のための広々リビングの家</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__thumb gallery__thumb--3">
+            <div class="gallery__overlay">
+              <span class="gallery__tag">平屋・25坪</span>
+              <p class="gallery__caption">ご夫婦二人のコンパクトな終の棲家</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__thumb gallery__thumb--4">
+            <div class="gallery__overlay">
+              <span class="gallery__tag">2階建て・40坪</span>
+              <p class="gallery__caption">薪ストーブのある大家族の家</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__thumb gallery__thumb--5">
+            <div class="gallery__overlay">
+              <span class="gallery__tag">平屋・28坪</span>
+              <p class="gallery__caption">南向きの縁側が気持ちいい日本家屋</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__thumb gallery__thumb--6">
+            <div class="gallery__overlay">
+              <span class="gallery__tag">2階建て・38坪</span>
+              <p class="gallery__caption">ガレージ付きアウトドア仕様の家</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 家づくりの流れ ========== -->
+  <section class="process section section--bg" id="process">
+    <div class="container">
+      <h2 class="section__title">家づくりの流れ</h2>
+      <p class="section__desc">初めての方でも安心。ご相談から完成まで、丁寧にサポートします。</p>
+      <div class="process__list">
+        <div class="process__item">
+          <div class="process__num">01</div>
+          <div class="process__icon"><i class="fas fa-comments"></i></div>
+          <h3 class="process__title">無料相談</h3>
+          <p class="process__desc">ご希望・ご予算・土地の有無など、まずはお話を聞かせてください。</p>
+        </div>
+        <div class="process__arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="process__item">
+          <div class="process__num">02</div>
+          <div class="process__icon"><i class="fas fa-drafting-compass"></i></div>
+          <h3 class="process__title">プラン提案</h3>
+          <p class="process__desc">間取り・仕様・見積もりをご提案。何度でも無料で修正対応します。</p>
+        </div>
+        <div class="process__arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="process__item">
+          <div class="process__num">03</div>
+          <div class="process__icon"><i class="fas fa-hard-hat"></i></div>
+          <h3 class="process__title">着工・施工</h3>
+          <p class="process__desc">代表が現場を管理。進捗報告を写真付きでお伝えします。</p>
+        </div>
+        <div class="process__arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="process__item">
+          <div class="process__num">04</div>
+          <div class="process__icon"><i class="fas fa-key"></i></div>
+          <h3 class="process__title">お引き渡し</h3>
+          <p class="process__desc">設備の使い方・メンテナンス方法を丁寧にご説明します。</p>
+        </div>
+        <div class="process__arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="process__item">
+          <div class="process__num">05</div>
+          <div class="process__icon"><i class="fas fa-heart"></i></div>
+          <h3 class="process__title">アフターフォロー</h3>
+          <p class="process__desc">定期点検・不具合対応を10年間無償でご対応します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== お客様の声 ========== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <h2 class="section__title">お客様の声</h2>
+      <div class="testimonials__grid">
+        <div class="testimonials__card">
+          <div class="testimonials__avatar"><i class="fas fa-user"></i></div>
+          <div class="testimonials__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonials__text">「打ち合わせから引き渡しまで、宮野さんが毎回来てくださって安心でした。無垢の床材が気持ちよくて、子どもたちも大喜びです。」</p>
+          <p class="testimonials__meta">松本市 / 30代ご夫婦 / 2階建て35坪</p>
+        </div>
+        <div class="testimonials__card">
+          <div class="testimonials__avatar"><i class="fas fa-user"></i></div>
+          <div class="testimonials__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonials__text">「予算内でこんなに素敵な家が建つとは思っていませんでした。細かい希望を全部聞いてもらえて、本当にお願いして良かったです。」</p>
+          <p class="testimonials__meta">塩尻市 / 40代ご夫婦 / 平屋28坪</p>
+        </div>
+        <div class="testimonials__card">
+          <div class="testimonials__avatar"><i class="fas fa-user"></i></div>
+          <div class="testimonials__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="testimonials__text">「引き渡し後もすぐに来てもらえるのが地元工務店の良さ。3年経った今でも定期点検をしてくれていて、ずっと安心して住めています。」</p>
+          <p class="testimonials__meta">安曇野市 / 50代ご夫婦 / 平屋25坪</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 料金の目安 ========== -->
+  <section class="pricing section section--bg" id="pricing">
+    <div class="container">
+      <h2 class="section__title">料金の目安</h2>
+      <p class="section__desc">土地代・諸経費別。詳しい見積もりは無料相談でご案内します。</p>
+      <div class="pricing__grid">
+        <div class="pricing__card">
+          <div class="pricing__head">
+            <span class="pricing__plan">規格住宅プラン</span>
+            <p class="pricing__plan-desc">決まった間取りから選ぶ、コストを抑えた選択肢</p>
+          </div>
+          <div class="pricing__price-wrap">
+            <span class="pricing__from">本体価格</span>
+            <span class="pricing__price">1,500万円〜</span>
+          </div>
+          <ul class="pricing__list">
+            <li><i class="fas fa-check"></i> 選べる間取りプラン10種類</li>
+            <li><i class="fas fa-check"></i> 地元産無垢材を標準採用</li>
+            <li><i class="fas fa-check"></i> 工期：約4〜5ヶ月</li>
+            <li><i class="fas fa-check"></i> 10年アフターフォロー</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--full">まず相談してみる</a>
+        </div>
+        <div class="pricing__card pricing__card--featured">
+          <div class="pricing__badge">おすすめ</div>
+          <div class="pricing__head">
+            <span class="pricing__plan">自由設計プラン</span>
+            <p class="pricing__plan-desc">間取りから素材まで、ゼロからつくるあなたの家</p>
+          </div>
+          <div class="pricing__price-wrap">
+            <span class="pricing__from">本体価格</span>
+            <span class="pricing__price">2,200万円〜</span>
+          </div>
+          <ul class="pricing__list">
+            <li><i class="fas fa-check"></i> 間取り・仕様を自由にカスタム</li>
+            <li><i class="fas fa-check"></i> 素材・設備を1点ずつ選択</li>
+            <li><i class="fas fa-check"></i> 工期：約6〜8ヶ月</li>
+            <li><i class="fas fa-check"></i> 10年アフターフォロー</li>
+          </ul>
+          <a href="#contact" class="btn btn--accent btn--full">まず相談してみる</a>
+        </div>
+      </div>
+      <p class="pricing__note">※表示価格はすべて税抜き・参考価格です。土地取得費・地盤改良費・外構工事費は別途となります。</p>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <h2 class="section__title">よくある質問</h2>
+      <div class="faq__list">
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>土地探しから相談できますか？</span>
+            <i class="fas fa-chevron-down faq__icon"></i>
+          </button>
+          <div class="faq__answer">
+            <p>はい、対応しています。地元の不動産会社と連携しており、土地探しから建築まで一緒にご相談いただけます。</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>松本市以外でも建てられますか？</span>
+            <i class="fas fa-chevron-down faq__icon"></i>
+          </button>
+          <div class="faq__answer">
+            <p>長野県内であれば対応可能です。松本市・塩尻市・安曇野市・大町市エリアを中心に施工しています。詳しくはお問い合わせください。</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>ローンの相談にも乗ってもらえますか？</span>
+            <i class="fas fa-chevron-down faq__icon"></i>
+          </button>
+          <div class="faq__answer">
+            <p>はい。住宅ローンの種類・金利・借入額のシミュレーションなど、ファイナンシャルプランナーと連携してご相談をお受けしています。</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>完成見学会に参加できますか？</span>
+            <i class="fas fa-chevron-down faq__icon"></i>
+          </button>
+          <div class="faq__answer">
+            <p>オーナー様のご了承をいただいた物件で、年3〜4回ほど完成見学会を開催しています。開催情報はお問い合わせいただくかSNSでご案内します。</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>断熱性能・耐震性能はどのくらいですか？</span>
+            <i class="fas fa-chevron-down faq__icon"></i>
+          </button>
+          <div class="faq__answer">
+            <p>断熱等級4以上・耐震等級2以上を標準仕様としています。長野の寒冷地に対応した高断熱仕様も選択可能です。詳しくはご相談ください。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== お問い合わせ ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section__title section__title--white">まずはお気軽にどうぞ</h2>
+      <p class="section__desc section__desc--white">「まだ考え中」でも大丈夫。どんな小さな疑問でもお聞きします。</p>
+      <form class="contact__form" onsubmit="return false;">
+        <div class="contact__row">
+          <div class="contact__field">
+            <label for="name">お名前 <span class="contact__required">必須</span></label>
+            <input type="text" id="name" name="name" placeholder="山田 太郎">
+          </div>
+          <div class="contact__field">
+            <label for="email">メールアドレス <span class="contact__required">必須</span></label>
+            <input type="email" id="email" name="email" placeholder="example@email.com">
+          </div>
+        </div>
+        <div class="contact__row">
+          <div class="contact__field">
+            <label for="phone">電話番号</label>
+            <input type="tel" id="phone" name="phone" placeholder="090-0000-0000">
+          </div>
+          <div class="contact__field">
+            <label for="subject">ご相談内容 <span class="contact__required">必須</span></label>
+            <select id="subject" name="subject">
+              <option value="">選択してください</option>
+              <option value="newbuild">新築を建てたい</option>
+              <option value="plan">間取り・プランを相談したい</option>
+              <option value="cost">費用・ローンの相談</option>
+              <option value="land">土地探しから相談したい</option>
+              <option value="event">見学会・イベントについて</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+        </div>
+        <div class="contact__field">
+          <label for="message">メッセージ</label>
+          <textarea id="message" name="message" rows="5" placeholder="ご希望・ご予算・気になることなど、なんでもお書きください"></textarea>
+        </div>
+        <button type="submit" class="btn btn--accent btn--lg btn--full">
+          送信する <i class="fas fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <i class="fas fa-home"></i>
+          <span>ふたば建築工房</span>
+        </div>
+        <p class="footer__tagline">地元の木で、地元の家を。</p>
+      </div>
+      <div class="footer__info">
+        <p><i class="fas fa-map-marker-alt"></i> 〒390-0874 長野県松本市大手2-4-8</p>
+        <p><i class="fas fa-phone"></i> 0263-55-4890</p>
+        <p><i class="fas fa-envelope"></i> info@futaba-kenchiku.example.com</p>
+        <p><i class="fas fa-clock"></i> 営業時間：平日・土 9:00〜18:00（日・祝休）</p>
+      </div>
+    </div>
+    <p class="footer__copy">&copy; 2024 ふたば建築工房. All Rights Reserved.</p>
+    <p class="footer__sample">※このサイトはポートフォリオ用のサンプルです。実在する工務店ではありません。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
